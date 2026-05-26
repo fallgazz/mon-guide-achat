@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ page.meta_description | default: site.description }}">
+    <meta name="keywords" content="{{ page.keywords | default: 'comparatif, guide achat, avis produit' }}">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <!-- Schema.org pour SEO local -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "{{ page.title }}",
+      "author": {
+        "@type": "Organization",
+        "name": "Guide Expert 2026"
+      },
+      "datePublished": "{{ page.date | date: '%Y-%m-%d' }}"
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="{{ '/' | relative_url }}" class="logo">🏠 Guide Expert 2026</a>
+            <nav>
+                <a href="{{ '/' | relative_url }}">Accueil</a>
+                <a href="{{ '/' | relative_url }}#comparatifs">Comparatifs</a>
+                <a href="{{ '/' | relative_url }}#guides">Guides</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        {{ content }}
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Guide Expert - Comparatifs indépendants. 
+            <br><small>*Ce site contient des liens affiliés. Nous pouvons recevoir une commission sans impact sur votre prix.*</small></p>
+        </div>
+    </footer>
+</body>
+</html>

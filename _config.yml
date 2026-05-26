@@ -1,0 +1,25 @@
+title: "Guide Expert 2026"
+description: "Comparatifs et guides d'achat indépendants pour choisir les meilleurs produits"
+baseurl: ""
+url: "https://tonpseudo.github.io"
+author: "Expert Maison"
+
+# SEO
+twitter_username: tonpseudo
+lang: fr
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+
+# Plugins (GitHub Pages compatible)
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Exclusions
+exclude:
+  - README.md
+  - scripts/
+  - digital_products/
